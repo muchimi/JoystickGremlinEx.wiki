@@ -15,3 +15,12 @@ The code will not be pushed to "released" status unless I am reasonably sure maj
 Thanks for your support.
 
 M
+
+# Documentation and change log
+
+[pre-release](https://github.com/muchimi/JoystickGremlinEx/tree/develop?tab=readme-ov-file#changelog)
+
+# Releases and pre-releases
+
+https://github.com/muchimi/JoystickGremlinEx/releases
+
