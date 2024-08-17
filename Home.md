@@ -1,4 +1,4 @@
-Welcome to the JoystickGremlinEx wiki!
+# Welcome to the JoystickGremlinEx wiki!
 
 Many of the in-progress changes are available as a pre-release for features in progress that are not completely stable or need further testing.
 
